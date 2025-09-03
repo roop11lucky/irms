@@ -1,0 +1,51 @@
+project_id,project_name,domain,start_date,end_date,required_skills
+P001,Project_01,Retail,2025-12-12,2026-01-17,BigQuery;SQL;Angular;Java
+P002,Project_02,EdTech,2025-11-26,2026-02-11,Spark;BigQuery
+P003,Project_03,FinTech,2025-12-02,2026-01-17,React;Power BI;SQL
+P004,Project_04,FinTech,2025-12-07,2026-01-02,GCP;Spark
+P005,Project_05,FinTech,2025-10-11,2026-01-25,GCP;Hadoop;AWS
+P006,Project_06,Retail,2025-10-15,2026-01-13,Docker;AWS
+P007,Project_07,Logistics,2025-10-22,2026-01-17,Spark;React;Hadoop;Power BI
+P008,Project_08,FinTech,2025-10-25,2026-01-07,Hadoop;AWS;Kubernetes;BigQuery
+P009,Project_09,Retail,2025-10-13,2025-10-19,Kubernetes;React;Angular
+P010,Project_10,EdTech,2025-12-05,2026-02-14,SQL;Azure;Hadoop;BigQuery
+P011,Project_11,FinTech,2025-12-05,2026-01-02,SQL;BigQuery;Docker
+P012,Project_12,Retail,2025-11-11,2026-02-27,Azure;GCP
+P013,Project_13,Logistics,2025-10-26,2026-01-06,BigQuery;AWS;Power BI
+P014,Project_14,Healthcare,2025-12-16,2026-01-14,Hadoop;SQL;Angular
+P015,Project_15,EdTech,2025-12-09,2026-02-22,Java;Angular;AWS
+P016,Project_16,Logistics,2025-10-22,2025-11-20,Kubernetes;SQL;Power BI
+P017,Project_17,Healthcare,2025-11-02,2025-11-05,Hadoop;BigQuery
+P018,Project_18,EdTech,2025-12-11,2026-02-28,Python;Kubernetes;BigQuery
+P019,Project_19,FinTech,2025-12-14,2026-02-26,Power BI;Azure;SQL;Angular
+P020,Project_20,Logistics,2025-09-24,2025-11-04,Angular;BigQuery;Hadoop
+P021,Project_21,Logistics,2025-10-09,2026-01-06,BigQuery;Spark;Power BI
+P022,Project_22,Retail,2025-12-25,2026-01-27,Java;BigQuery;Spark;Python
+P023,Project_23,Healthcare,2025-12-21,2026-02-10,Python;Kubernetes;GCP
+P024,Project_24,Retail,2025-10-15,2025-11-17,SQL;GCP
+P025,Project_25,EdTech,2025-11-30,2026-01-09,Angular;React
+P026,Project_26,Logistics,2025-12-07,2025-12-20,Docker;Hadoop;SQL
+P027,Project_27,Retail,2025-11-21,2025-12-14,Hadoop;Azure;SQL
+P028,Project_28,Healthcare,2025-11-08,2026-02-06,Azure;Java
+P029,Project_29,Retail,2025-11-14,2025-12-27,Hadoop;BigQuery
+P030,Project_30,EdTech,2025-11-03,2025-11-08,GCP;Java;AWS;Python
+P031,Project_31,Healthcare,2025-10-09,2025-11-03,Java;Azure;GCP;BigQuery
+P032,Project_32,Healthcare,2025-09-30,2025-11-29,AWS;BigQuery;GCP;Java
+P033,Project_33,Retail,2025-11-07,2026-02-23,Python;Kubernetes;Docker
+P034,Project_34,Healthcare,2025-11-21,2026-01-24,Angular;BigQuery;Java;Spark
+P035,Project_35,EdTech,2025-11-15,2026-01-25,SQL;BigQuery;AWS;Java
+P036,Project_36,Retail,2025-12-18,2026-02-13,Python;SQL
+P037,Project_37,EdTech,2025-11-04,2026-02-27,Java;Angular
+P038,Project_38,Logistics,2025-10-28,2025-11-10,AWS;Azure
+P039,Project_39,Healthcare,2025-12-10,2026-01-14,Power BI;Hadoop;Docker;AWS
+P040,Project_40,Logistics,2025-10-02,2025-11-07,Power BI;React;AWS;BigQuery
+P041,Project_41,FinTech,2025-11-16,2026-02-07,Kubernetes;AWS;SQL
+P042,Project_42,FinTech,2025-11-26,2025-12-06,GCP;Angular;Azure;Power BI
+P043,Project_43,Retail,2025-11-13,2026-03-01,Java;BigQuery;GCP
+P044,Project_44,Logistics,2025-10-03,2025-10-31,GCP;Python;AWS;SQL
+P045,Project_45,Retail,2025-10-07,2025-12-02,Hadoop;Azure
+P046,Project_46,FinTech,2025-11-18,2025-12-07,Angular;BigQuery;Spark;Kubernetes
+P047,Project_47,FinTech,2025-11-12,2025-11-16,Spark;GCP
+P048,Project_48,Retail,2025-10-11,2025-12-25,Spark;Kubernetes
+P049,Project_49,Retail,2025-11-13,2025-12-04,Hadoop;Spark
+P050,Project_50,Logistics,2025-09-29,2025-10-20,Kubernetes;Angular

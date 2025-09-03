@@ -1,0 +1,3 @@
+CREATE CONSTRAINT employee_id IF NOT EXISTS ON (e:Employee) ASSERT e.employee_id IS UNIQUE;
+CREATE CONSTRAINT project_id IF NOT EXISTS ON (p:Project) ASSERT p.project_id IS UNIQUE;
+CREATE CONSTRAINT skill_name IF NOT EXISTS ON (s:Skill) ASSERT s.name IS UNIQUE;

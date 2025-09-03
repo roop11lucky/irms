@@ -1,0 +1,151 @@
+employee_id,name,role,location,years_experience,available_from,skills
+E001,Brandon Ray,Backend Developer,Bangalore,7.7,2025-12-01,Angular;React;Power BI
+E002,Tanya Jones,Backend Developer,Remote,7.7,2025-10-06,Kubernetes;AWS
+E003,Laura Mccullough,Backend Developer,Bangalore,1.8,2025-09-30,Docker;Kubernetes;Python
+E004,Dean Ward,DevOps Engineer,Hyderabad,7.4,2025-09-28,Angular;Azure;Kubernetes;SQL;Python
+E005,Christine Gonzalez,Frontend Developer,Remote,4.8,2025-11-15,React;Angular;GCP;Java
+E006,Katherine Green,Backend Developer,Chennai,1.9,2025-11-26,Kubernetes;SQL;Python;Azure
+E007,Danny Harrington,DevOps Engineer,Bangalore,9.8,2025-10-06,Java;Docker;SQL;BigQuery;Kubernetes
+E008,Ruben Wright,Data Engineer,Delhi,2.7,2025-09-17,Python;BigQuery
+E009,Rachel Beck,Frontend Developer,Pune,9.9,2025-11-04,Hadoop;Java;AWS
+E010,Juan Stephens,Data Engineer,Chennai,6.7,2025-09-13,React;GCP;Spark;Angular
+E011,Jason Carroll,Data Engineer,Remote,9.4,2025-09-26,Kubernetes;BigQuery
+E012,Laura Delacruz,Frontend Developer,Delhi,7.6,2025-09-23,Azure;AWS;SQL
+E013,Christopher Guzman,DevOps Engineer,Hyderabad,7.2,2025-11-01,Angular;Python
+E014,Stephen Stevens,Data Engineer,Chennai,3.4,2025-10-24,Kubernetes;Power BI;GCP
+E015,Anthony Cross,Frontend Developer,Remote,5.5,2025-11-11,React;SQL;Hadoop;Angular;Docker
+E016,Mary Acosta,DevOps Engineer,Pune,7.7,2025-10-12,Kubernetes;AWS;GCP;Angular;React
+E017,Jamie Lara,DevOps Engineer,Chennai,1.8,2025-11-25,Hadoop;Java
+E018,Elizabeth Hensley,Frontend Developer,Remote,2.4,2025-09-22,Kubernetes;Java;AWS;Power BI;Hadoop
+E019,Timothy Norris,QA Engineer,Delhi,3.3,2025-10-28,BigQuery;Power BI
+E020,Chelsey Bell,Backend Developer,Remote,9.0,2025-10-09,Spark;BigQuery;GCP;Java
+E021,Joseph Rush,Data Engineer,Chennai,2.4,2025-11-07,Power BI;Hadoop
+E022,Crystal Jackson,Data Engineer,Delhi,7.9,2025-11-01,Hadoop;BigQuery
+E023,Rachel Williams,Data Engineer,Remote,5.6,2025-11-18,React;GCP;Hadoop
+E024,Terrance Nelson,DevOps Engineer,Delhi,9.3,2025-09-27,Azure;Python;Java;GCP
+E025,Denise Williams,Data Engineer,Hyderabad,1.5,2025-11-25,Java;Power BI
+E026,Nicholas Pierce,QA Engineer,Bangalore,9.8,2025-10-06,React;BigQuery;Azure
+E027,Alex Collins,DevOps Engineer,Hyderabad,3.4,2025-10-30,Angular;Docker;Power BI;Hadoop;SQL
+E028,Chelsea Mueller,QA Engineer,Remote,6.8,2025-12-01,Docker;Azure;Java;Angular;BigQuery
+E029,William Gonzales,Backend Developer,Pune,1.2,2025-10-30,Kubernetes;Angular;Python
+E030,Jennifer Jackson,Backend Developer,Remote,6.7,2025-10-19,Java;Python;GCP
+E031,Beth Wright,Backend Developer,Delhi,3.1,2025-11-25,Angular;Docker;React;Kubernetes;BigQuery
+E032,Stephanie Wright,QA Engineer,Hyderabad,8.1,2025-11-19,Angular;Java;Spark;BigQuery;AWS
+E033,Kimberly Rangel,Data Engineer,Chennai,4.7,2025-09-28,BigQuery;Hadoop
+E034,John Vasquez,Backend Developer,Bangalore,4.6,2025-10-17,Spark;Java;Angular;Power BI
+E035,Maurice Hodge,Frontend Developer,Delhi,5.0,2025-10-11,React;SQL;Azure;Angular;Java
+E036,Victoria Benson,QA Engineer,Delhi,1.9,2025-11-08,Java;Spark
+E037,Juan Harris,Frontend Developer,Hyderabad,4.7,2025-11-02,Angular;AWS;Python;React;Spark
+E038,Alyssa Smith,Backend Developer,Chennai,3.4,2025-10-01,SQL;AWS;Power BI;Docker;Azure
+E039,Charles Brown,Frontend Developer,Hyderabad,3.7,2025-11-29,Kubernetes;Power BI
+E040,Robin Miller,DevOps Engineer,Bangalore,7.7,2025-11-14,Python;Kubernetes
+E041,Barbara Taylor,QA Engineer,Delhi,9.3,2025-11-21,Python;Docker;Java
+E042,Jennifer Thompson,Frontend Developer,Bangalore,6.4,2025-11-17,AWS;Java;Kubernetes
+E043,Michael Ward,Frontend Developer,Delhi,6.4,2025-10-03,AWS;BigQuery
+E044,Nancy Knight,DevOps Engineer,Delhi,5.7,2025-11-21,Angular;BigQuery;Power BI;GCP
+E045,Lauren Mann,Frontend Developer,Pune,4.6,2025-10-27,Azure;GCP;Java;Python
+E046,Robert Hunt,QA Engineer,Delhi,10.0,2025-10-17,Java;Docker
+E047,Daniel Olsen,Frontend Developer,Delhi,3.4,2025-10-17,Java;Angular;GCP;SQL
+E048,Katherine Terry,Frontend Developer,Chennai,8.5,2025-11-04,Kubernetes;Spark;BigQuery;Docker
+E049,Kimberly Stewart,Backend Developer,Remote,8.4,2025-10-15,BigQuery;Java;React;SQL
+E050,Christine Crawford,Backend Developer,Bangalore,7.7,2025-10-18,SQL;Hadoop;Kubernetes
+E051,Dennis Hernandez,Frontend Developer,Remote,4.1,2025-10-20,Docker;Azure;SQL;Python
+E052,Keith Gutierrez,Backend Developer,Remote,4.8,2025-11-11,Python;Hadoop;GCP;React
+E053,Diamond Rosales,Data Engineer,Hyderabad,7.7,2025-09-28,Docker;Python;Java;Power BI;React
+E054,Pamela Lopez,DevOps Engineer,Bangalore,8.5,2025-09-30,AWS;React;Python
+E055,Rachel Galloway,Data Engineer,Pune,9.1,2025-11-06,GCP;Angular
+E056,Stephen Suarez,Frontend Developer,Remote,1.9,2025-10-01,Kubernetes;Power BI;React;Angular;Spark
+E057,Jeffery Huffman,Frontend Developer,Chennai,1.2,2025-09-13,Spark;AWS;BigQuery;Angular
+E058,Johnny Hurley,Data Engineer,Hyderabad,8.1,2025-10-29,AWS;Python
+E059,Sherry Robinson,QA Engineer,Hyderabad,2.8,2025-10-21,GCP;SQL;Angular;Power BI;Python
+E060,Christopher Rivera,Frontend Developer,Chennai,4.0,2025-09-13,Spark;SQL
+E061,Michael Mack,Data Engineer,Remote,5.6,2025-09-22,Python;Java;SQL;React
+E062,Charles Deleon,DevOps Engineer,Pune,1.3,2025-09-15,GCP;Power BI;Hadoop;AWS;Kubernetes
+E063,Tanya Lucero,DevOps Engineer,Bangalore,4.5,2025-09-13,SQL;Python;Power BI
+E064,Cameron Peck,QA Engineer,Bangalore,5.7,2025-09-14,GCP;AWS;Java
+E065,Ryan Webb,Data Engineer,Delhi,3.8,2025-11-17,Power BI;SQL
+E066,Thomas Acosta,DevOps Engineer,Pune,7.0,2025-09-24,AWS;Power BI;SQL;Docker
+E067,Wendy Davis,Frontend Developer,Hyderabad,4.8,2025-09-17,BigQuery;Power BI;React;Kubernetes;Hadoop
+E068,Emma Williams,Data Engineer,Chennai,5.9,2025-11-03,SQL;Hadoop
+E069,Adam Cain,Frontend Developer,Chennai,8.1,2025-10-16,Azure;Hadoop;Spark;BigQuery
+E070,James Mccall,Frontend Developer,Delhi,5.3,2025-09-15,BigQuery;Java;SQL
+E071,Ryan Cardenas,DevOps Engineer,Remote,6.7,2025-11-23,Java;Spark;Angular;BigQuery
+E072,Matthew Thomas,Data Engineer,Hyderabad,8.3,2025-09-26,Python;Hadoop;Angular
+E073,Valerie King,QA Engineer,Delhi,8.6,2025-10-05,Azure;AWS
+E074,Heather Ward,DevOps Engineer,Hyderabad,7.5,2025-10-20,Azure;AWS;Angular;React;Python
+E075,Alyssa Robinson,Backend Developer,Chennai,3.0,2025-11-09,Python;Docker;Angular;Java;Azure
+E076,Debra Henson,Frontend Developer,Chennai,7.0,2025-11-16,Spark;Azure;Kubernetes;Docker
+E077,Shelby Smith,QA Engineer,Delhi,5.0,2025-10-31,Power BI;Azure;Spark
+E078,Michael Harris,Data Engineer,Hyderabad,8.6,2025-11-22,Spark;Hadoop;Docker;Azure
+E079,Taylor Williams,Frontend Developer,Pune,5.0,2025-11-17,Angular;SQL;GCP;Power BI
+E080,Susan Coleman,DevOps Engineer,Bangalore,2.2,2025-11-24,AWS;Power BI;React
+E081,Jerry Lucero,Frontend Developer,Bangalore,4.7,2025-12-01,Docker;Azure;AWS;Python
+E082,Miss Heather Anderson,Frontend Developer,Chennai,4.5,2025-10-12,Hadoop;Spark
+E083,Amber Grant,DevOps Engineer,Chennai,5.3,2025-11-19,SQL;Spark;AWS;Power BI
+E084,James Gordon,DevOps Engineer,Remote,7.6,2025-11-26,Azure;Angular;SQL
+E085,Colleen Scott,QA Engineer,Chennai,1.3,2025-10-12,BigQuery;Hadoop;AWS;React
+E086,Brandon Wilson,QA Engineer,Hyderabad,9.8,2025-11-25,AWS;Kubernetes
+E087,Paul Mendez,DevOps Engineer,Remote,1.2,2025-10-10,React;Azure;Hadoop;Python;SQL
+E088,Michael Murphy,QA Engineer,Pune,2.9,2025-09-16,GCP;Spark;AWS;SQL
+E089,Angela Park,QA Engineer,Pune,8.5,2025-10-23,Python;Power BI;Docker;Hadoop;GCP
+E090,Keith Benson,Frontend Developer,Remote,1.6,2025-11-10,Spark;Python
+E091,Catherine Arias,Frontend Developer,Hyderabad,8.6,2025-11-27,Angular;React;Azure
+E092,Darrell Combs,Backend Developer,Delhi,9.5,2025-11-18,Power BI;SQL;GCP;React;Kubernetes
+E093,Karen Miller,DevOps Engineer,Remote,7.5,2025-09-17,SQL;Java;Kubernetes
+E094,Jennifer Flores,Backend Developer,Pune,6.2,2025-10-22,AWS;Power BI;Angular;Java;Kubernetes
+E095,Megan Chavez,Frontend Developer,Bangalore,7.3,2025-11-05,Hadoop;BigQuery;Kubernetes;Java
+E096,Anthony Turner,DevOps Engineer,Bangalore,4.1,2025-10-24,BigQuery;GCP;Java;Docker;Spark
+E097,Paul Webb,Backend Developer,Chennai,8.4,2025-11-04,AWS;GCP
+E098,Nicholas Cook,QA Engineer,Remote,2.4,2025-09-28,Power BI;Docker;BigQuery
+E099,Mr. Jeffery Kelley,Data Engineer,Delhi,8.3,2025-11-27,Azure;AWS;Power BI;Kubernetes;SQL
+E100,Angela King,Data Engineer,Hyderabad,8.5,2025-09-22,SQL;Azure
+E101,Trevor Baker,Frontend Developer,Chennai,6.1,2025-11-25,GCP;Python;Azure;Hadoop;React
+E102,Daniel Tapia,QA Engineer,Hyderabad,4.2,2025-11-06,GCP;SQL;Kubernetes;Spark
+E103,Gina Hernandez,DevOps Engineer,Bangalore,5.6,2025-09-24,Java;Angular;Power BI
+E104,Daniel Bryant,QA Engineer,Chennai,6.0,2025-11-26,Power BI;Azure;BigQuery
+E105,Nicole Buck,QA Engineer,Chennai,8.1,2025-09-14,SQL;Angular
+E106,Donna Wilson MD,QA Engineer,Remote,3.2,2025-11-13,Azure;Docker;Spark;GCP
+E107,Sarah Buchanan,QA Engineer,Remote,6.0,2025-09-22,Power BI;Azure;SQL;Hadoop
+E108,Karen Haley,Data Engineer,Hyderabad,2.1,2025-10-25,GCP;Java;Power BI
+E109,Sandra Downs,DevOps Engineer,Remote,2.7,2025-09-16,Power BI;Azure;SQL
+E110,Karen Castro,DevOps Engineer,Delhi,6.4,2025-11-07,Hadoop;Angular
+E111,Sierra Garcia,Data Engineer,Hyderabad,4.2,2025-11-26,Python;Power BI;Docker;React
+E112,Jeremy Obrien,Data Engineer,Bangalore,9.8,2025-10-18,Power BI;React;BigQuery;Azure
+E113,Nancy Peterson,Backend Developer,Bangalore,6.2,2025-11-11,Azure;Hadoop;GCP;React;Python
+E114,Nancy Frank,Data Engineer,Chennai,2.0,2025-11-01,AWS;Azure
+E115,Matthew Sanford,Backend Developer,Delhi,6.7,2025-10-30,React;Hadoop
+E116,Jessica Hansen,DevOps Engineer,Pune,1.8,2025-10-06,Java;Docker;AWS
+E117,Christine Daniels,DevOps Engineer,Delhi,8.1,2025-09-19,Spark;Docker;AWS
+E118,Stephanie Coleman,QA Engineer,Chennai,3.7,2025-10-31,SQL;Kubernetes;Spark;Python;Power BI
+E119,Bradley Garrett,Backend Developer,Hyderabad,6.6,2025-09-13,BigQuery;Java;React;Angular
+E120,Lisa Wade,Frontend Developer,Delhi,1.7,2025-11-16,AWS;Azure
+E121,Angela Davis,DevOps Engineer,Chennai,3.6,2025-11-09,SQL;Power BI;Hadoop
+E122,Robin Smith,QA Engineer,Bangalore,7.2,2025-11-06,Spark;Hadoop;BigQuery;Kubernetes
+E123,Lisa Guerrero,Frontend Developer,Chennai,2.0,2025-10-11,BigQuery;React;SQL
+E124,Christina Howell,Frontend Developer,Bangalore,1.5,2025-09-19,Kubernetes;Power BI;Hadoop;SQL
+E125,Christopher Wolfe,QA Engineer,Bangalore,5.2,2025-11-13,Power BI;AWS;SQL;Docker
+E126,Henry Young,DevOps Engineer,Chennai,4.9,2025-11-19,AWS;Power BI
+E127,Michael Thomas,Data Engineer,Delhi,3.3,2025-10-14,Angular;BigQuery
+E128,Marc Wall,DevOps Engineer,Delhi,9.6,2025-09-16,Kubernetes;Python;React;Azure
+E129,Joshua Clark,DevOps Engineer,Remote,5.0,2025-09-13,React;Kubernetes;AWS;BigQuery
+E130,Joseph Ellis,QA Engineer,Bangalore,5.2,2025-11-21,GCP;Hadoop;BigQuery;Java;React
+E131,Cory Dixon,Data Engineer,Chennai,7.2,2025-10-21,BigQuery;AWS;Docker;Python
+E132,Tonya Rivera,QA Engineer,Bangalore,3.8,2025-09-26,Java;Spark;AWS;Docker
+E133,David Tate,Backend Developer,Remote,8.8,2025-11-29,AWS;Python;Angular;Docker;GCP
+E134,Brandon Shelton,DevOps Engineer,Chennai,6.6,2025-09-29,Angular;SQL
+E135,Amy Harper,DevOps Engineer,Hyderabad,9.3,2025-11-13,Power BI;Azure;Java;Python;Kubernetes
+E136,Jody Ellis,Frontend Developer,Remote,2.4,2025-10-11,Docker;AWS
+E137,Paul Cobb,Backend Developer,Hyderabad,9.9,2025-11-21,Azure;Java
+E138,Linda Douglas,Frontend Developer,Chennai,9.4,2025-11-12,Docker;Power BI;SQL;AWS
+E139,James Franklin,QA Engineer,Chennai,3.2,2025-10-25,AWS;Angular;Kubernetes
+E140,Dr. Sharon Mckee,DevOps Engineer,Remote,8.9,2025-11-29,SQL;Spark
+E141,Andrew Thompson,QA Engineer,Pune,9.4,2025-10-24,Hadoop;Python;SQL;Power BI
+E142,Kevin King,DevOps Engineer,Delhi,10.0,2025-11-25,Hadoop;React;Azure;Docker;Power BI
+E143,Ian Mitchell,Data Engineer,Pune,6.0,2025-10-30,Azure;GCP;Angular;Power BI;Kubernetes
+E144,Alexander Terry,QA Engineer,Hyderabad,8.7,2025-10-10,Python;GCP;Power BI;Azure;AWS
+E145,Christina Sanchez,QA Engineer,Remote,8.1,2025-10-28,Azure;Python;React
+E146,Dylan Pena,DevOps Engineer,Delhi,4.0,2025-11-19,Hadoop;Azure
+E147,Chelsea Ross,Backend Developer,Delhi,9.2,2025-09-23,Power BI;React
+E148,Cindy Walton,QA Engineer,Remote,9.7,2025-11-27,Azure;Spark
+E149,David Roman,Data Engineer,Pune,6.6,2025-10-26,BigQuery;Java;GCP;Hadoop;Docker
+E150,Mrs. Jamie Sanders MD,QA Engineer,Pune,6.6,2025-10-08,Hadoop;Docker;Python;Kubernetes;Java

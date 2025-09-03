@@ -1,0 +1,7 @@
+neo4j:
+  uri: bolt://localhost:7687
+  user: neo4j
+  password: ${NEO4J_PASSWORD}
+app:
+  default_view: dashboard
+  enable_alerts: true
